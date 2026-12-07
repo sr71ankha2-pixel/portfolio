@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+
+Host: https://sr71ankha2-pixel.github.io/portfolio
+Sitemap: https://sr71ankha2-pixel.github.io/portfolio/sitemap.xml
